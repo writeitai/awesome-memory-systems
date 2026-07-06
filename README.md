@@ -73,21 +73,21 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 Benchmarks and evaluation frameworks for agent memory.
 Dates are the first arXiv release (v1), ordered by release date, newest first.
 
-- `2026-05-18` — [EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421)
-- `2026-05-12` — [LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues](https://arxiv.org/abs/2605.12493)
-- `2026-03-02` — [AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations](https://arxiv.org/abs/2603.01966)
-- `2026-02-22` — [Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320)
-- `2026-02-18` — [MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/abs/2602.16313)
-- `2026-02-11` — [Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents](https://arxiv.org/abs/2602.10715)
-- `2026-01-17` — [MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models](https://arxiv.org/abs/2601.11969)
+- `2026-05-18` — [EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421) · [code](https://github.com/DSAIL-Memory/EvoMemBench)
+- `2026-05-12` — [LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues](https://arxiv.org/abs/2605.12493) · [code](https://github.com/xiaowu0162/LongMemEval-V2) · [dataset](https://huggingface.co/datasets/xiaowu0162/longmemeval-v2) · [leaderboard](https://xiaowu0162.github.io/longmemeval-v2/#leaderboard)
+- `2026-03-02` — [AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations](https://arxiv.org/abs/2603.01966) · [code](https://github.com/AGI-Eval-Official/amemgym) · [dataset](https://huggingface.co/datasets/AGI-Eval/AMemGym)
+- `2026-02-22` — [Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320) · [code](https://github.com/FredJiang0324/Anatomy-of-Agentic-Memory)
+- `2026-02-18` — [MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/abs/2602.16313) · [code](https://github.com/ZexueHe/MemoryArena) · [dataset](https://huggingface.co/datasets/ZexueHe/memoryarena)
+- `2026-02-11` — [Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents](https://arxiv.org/abs/2602.10715) · [code](https://github.com/xjtuleeyf/Locomo-Plus)
+- `2026-01-17` — [MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models](https://arxiv.org/abs/2601.11969) · [code](https://github.com/LCM-Lab/MemRewardBench) · [dataset](https://huggingface.co/datasets/LCM-Lab/MemRewardBench)
 - `2025-11-25` — [Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857)
 - `2025-10-27` — [Evaluating Long-Term Memory for Long-Context Question Answering](https://arxiv.org/abs/2510.23730)
-- `2025-10-20` — [MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281)
-- `2025-08-26` — [Building Self-Evolving Agents via Experience-Driven Lifelong Learning: A Framework and Benchmark (StuLife)](https://arxiv.org/abs/2508.19005)
-- `2025-07-07` — [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (MemoryAgentBench)](https://arxiv.org/abs/2507.05257)
-- `2025-02-18` — [REALTALK: A 21-Day Real-World Dataset for Long-Term Conversation](https://arxiv.org/abs/2502.13270)
-- `2024-10-14` — [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813)
-- `2024-02-27` — [Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)](https://arxiv.org/abs/2402.17753)
+- `2025-10-20` — [MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281) · [code](https://github.com/THUIR/MemoryBench) · [dataset](https://huggingface.co/datasets/THUIR/MemoryBench)
+- `2025-08-26` — [Building Self-Evolving Agents via Experience-Driven Lifelong Learning: A Framework and Benchmark (StuLife)](https://arxiv.org/abs/2508.19005) · [code](https://github.com/ECNU-ICALK/ELL-StuLife) · [dataset](https://huggingface.co/datasets/ecnu-icalk/ELL-StuLife)
+- `2025-07-07` — [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (MemoryAgentBench)](https://arxiv.org/abs/2507.05257) · [code](https://github.com/HUST-AI-HYZ/MemoryAgentBench) · [dataset](https://huggingface.co/datasets/ai-hyz/MemoryAgentBench)
+- `2025-02-18` — [REALTALK: A 21-Day Real-World Dataset for Long-Term Conversation](https://arxiv.org/abs/2502.13270) · [code](https://github.com/danny911kr/REALTALK)
+- `2024-10-14` — [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813) · [code](https://github.com/xiaowu0162/LongMemEval) · [dataset](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned)
+- `2024-02-27` — [Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)](https://arxiv.org/abs/2402.17753) · [code](https://github.com/snap-research/locomo)
 
 ## Articles & Talks
 

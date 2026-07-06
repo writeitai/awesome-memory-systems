@@ -9,6 +9,7 @@ resources for giving AI systems short-term, long-term, and structured memory.
 ## Contents
 
 - [Memory Frameworks & Libraries](#memory-frameworks--libraries)
+- [Building Blocks](#building-blocks)
 - [Papers & Research](#papers--research)
 - [Evals & Benchmarks](#evals--benchmarks)
 - [Articles & Talks](#articles--talks)
@@ -19,11 +20,43 @@ resources for giving AI systems short-term, long-term, and structured memory.
 - [Graphiti](https://github.com/getzep/graphiti) — Framework by Zep for building real-time, temporally-aware knowledge graphs as agent memory; tracks how facts change over time instead of only storing static snapshots.
 - [GraphRAG](https://github.com/microsoft/graphrag) — Microsoft's modular graph-based RAG system; extracts an entity knowledge graph from unstructured text and uses community summaries for reasoning over large private corpora.
 - [HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG) — Neurobiologically inspired long-term memory framework for LLMs modeled on hippocampal indexing theory; improves multi-hop retrieval (associativity) and sense-making over complex contexts.
+- [HiRAG](https://github.com/hhy-huang/HiRAG) — Hierarchical graph-based RAG (EMNLP 2025 Findings); builds multi-level knowledge graphs by recursively clustering entity embeddings (HiIndex) and retrieves across local, bridge, and global levels (HiRetrieval).
 - [Ladybug](https://github.com/LadybugDB/ladybug) — Embedded property graph database built for query speed and scalability; a storage substrate for graph-based memory rather than a memory framework itself.
 - [Letta](https://github.com/letta-ai/letta) — Framework (formerly MemGPT) for building stateful agents with advanced memory that can learn and self-improve over time; includes an API, CLI, and agent runtime.
 - [LightRAG](https://github.com/HKUDS/LightRAG) — Simple and fast retrieval-augmented generation combining graph-based indexing with dual-level (local + global) retrieval.
 - [Mem0](https://github.com/mem0ai/mem0) — Universal memory layer for personalized AI; remembers user preferences and facts across sessions and adapts over time, with hosted and self-hosted options.
 - [PageIndex](https://github.com/VectifyAI/PageIndex) — Vectorless, reasoning-based RAG; builds a hierarchical table-of-contents-like tree index of documents that LLMs navigate by reasoning instead of vector similarity.
+
+## Building Blocks
+
+Component libraries for building memory systems: extracting facts, claims,
+entities, and relations from raw text, and resolving or deduplicating them.
+
+### Fact & Claim Extraction
+
+- [ClaimeAI](https://github.com/BharathxD/ClaimeAI) — LangGraph-based fact-checking system; decomposes text into individual claims, verifies each against real-world evidence, and reports what's accurate.
+- [ClaimsMCP](https://github.com/AdamGustavsson/ClaimsMCP) — The Claimify multi-stage claim-extraction methodology delivered as a local MCP server.
+- [claimify](https://github.com/deshwalmahesh/claimify) — Unofficial implementation of Microsoft's Claimify for high-quality claim extraction from LLM outputs.
+- [FActScore](https://github.com/shmsw25/FActScore) — Fine-grained atomic evaluation of factual precision in long-form text generation (EMNLP 2023).
+- [VeriScore](https://github.com/Yixiao-Song/VeriScore) — Pipelined factuality metric: claim extraction, evidence retrieval via web search, and claim verification.
+- [Molecular Facts](https://github.com/anisha2102/molecular_facts) — Code for "Molecular Facts: Desiderata for Decontextualization in LLM Fact Verification"; explores the right granularity for atomic facts.
+- [Long-Form Factuality (SAFE)](https://github.com/google-deepmind/long-form-factuality) — Google DeepMind's official code for "Long-form factuality in large language models", including the Search-Augmented Factuality Evaluator.
+
+### Entity & Relation Extraction
+
+- [GLiNER](https://github.com/urchade/GLiNER) — Generalist and lightweight model for zero-shot named entity recognition.
+- [GLiREL](https://github.com/jackboyla/GLiREL) — Generalist and lightweight model for zero-shot relation extraction; companion to GLiNER.
+
+### Coreference Resolution
+
+- [fastcoref](https://github.com/shon-otmazgin/fastcoref) — Fast, accurate, and easy-to-use coreference resolution (F-COREF).
+- [Maverick](https://github.com/SapienzaNLP/maverick-coref) — Efficient and accurate coreference resolution defying recent trends (ACL 2024).
+
+### Entity Resolution & Deduplication
+
+- [dedupe](https://github.com/dedupeio/dedupe) — Python library using machine learning and active learning for fuzzy matching, deduplication, and entity resolution on structured data.
+- [Splink](https://github.com/moj-analytical-services/splink) — Fast, accurate, and scalable probabilistic record linkage and deduplication.
+- [Zingg](https://github.com/zinggAI/zingg) — ML-based entity resolution for big data, built on Spark.
 
 ## Papers & Research
 
@@ -64,9 +97,11 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-07-10` — [MIRIX: Multi-Agent Memory System for LLM-Based Agents](https://arxiv.org/abs/2507.07957) · [code](https://github.com/Mirix-AI/MIRIX)
 - `2025-06-09` — [G-Memory: Tracing Hierarchical Memory for Multi-Agent Systems](https://arxiv.org/abs/2506.07398) · [code](https://github.com/bingreeky/GMemory)
 - `2025-04-22` — [From Human Memory to AI Memory: A Survey on Memory Mechanisms in the Era of LLMs](https://arxiv.org/abs/2504.15965)
+- `2025-03-13` — [Retrieval-Augmented Generation with Hierarchical Knowledge (HiRAG)](https://arxiv.org/abs/2503.10150) · [code](https://github.com/hhy-huang/HiRAG)
 - `2025-03-05` — [Memory Injection Attacks on LLM Agents via Query-Only Interaction](https://arxiv.org/abs/2503.03704) · [code](https://github.com/dsh3n77/MINJA)
 - `2025-02-17` — [A-MEM: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110) · [code](https://github.com/WujiangXu/A-mem)
 - `2025-02-17` — [Unveiling Privacy Risks in LLM Agent Memory](https://arxiv.org/abs/2502.13172)
+- `2025-02-15` — [Towards Effective Extraction and Evaluation of Factual Claims (Claimify)](https://arxiv.org/abs/2502.10855)
 - `2025-01-20` — [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) · [code](https://github.com/getzep/graphiti)
 
 ## Evals & Benchmarks

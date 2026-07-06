@@ -9,9 +9,6 @@ resources for giving AI systems short-term, long-term, and structured memory.
 ## Contents
 
 - [Memory Frameworks & Libraries](#memory-frameworks--libraries)
-- [Vector Stores](#vector-stores)
-- [Knowledge Graphs & Structured Memory](#knowledge-graphs--structured-memory)
-- [Agent Frameworks with Built-in Memory](#agent-frameworks-with-built-in-memory)
 - [Papers & Research](#papers--research)
 - [Articles & Talks](#articles--talks)
 
@@ -26,18 +23,6 @@ resources for giving AI systems short-term, long-term, and structured memory.
 - [LightRAG](https://github.com/HKUDS/LightRAG) — Simple and fast retrieval-augmented generation combining graph-based indexing with dual-level (local + global) retrieval.
 - [Mem0](https://github.com/mem0ai/mem0) — Universal memory layer for personalized AI; remembers user preferences and facts across sessions and adapts over time, with hosted and self-hosted options.
 - [PageIndex](https://github.com/VectifyAI/PageIndex) — Vectorless, reasoning-based RAG; builds a hierarchical table-of-contents-like tree index of documents that LLMs navigate by reasoning instead of vector similarity.
-
-## Vector Stores
-
-<!-- Embedding storage and retrieval backends commonly used as memory substrates. -->
-
-## Knowledge Graphs & Structured Memory
-
-<!-- Graph-based and schema-based approaches to agent memory. -->
-
-## Agent Frameworks with Built-in Memory
-
-<!-- Agent frameworks whose memory subsystem is notable on its own. -->
 
 ## Papers & Research
 

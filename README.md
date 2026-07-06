@@ -80,8 +80,14 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2026-02-18` — [MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/abs/2602.16313)
 - `2026-02-11` — [Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents](https://arxiv.org/abs/2602.10715)
 - `2026-01-17` — [MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models](https://arxiv.org/abs/2601.11969)
+- `2025-11-25` — [Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory](https://arxiv.org/abs/2511.20857)
 - `2025-10-27` — [Evaluating Long-Term Memory for Long-Context Question Answering](https://arxiv.org/abs/2510.23730)
 - `2025-10-20` — [MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281)
+- `2025-08-26` — [Building Self-Evolving Agents via Experience-Driven Lifelong Learning: A Framework and Benchmark (StuLife)](https://arxiv.org/abs/2508.19005)
+- `2025-07-07` — [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions (MemoryAgentBench)](https://arxiv.org/abs/2507.05257)
+- `2025-02-18` — [REALTALK: A 21-Day Real-World Dataset for Long-Term Conversation](https://arxiv.org/abs/2502.13270)
+- `2024-10-14` — [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813)
+- `2024-02-27` — [Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)](https://arxiv.org/abs/2402.17753)
 
 ## Articles & Talks
 

@@ -10,6 +10,7 @@ resources for giving AI systems short-term, long-term, and structured memory.
 
 - [Memory Frameworks & Libraries](#memory-frameworks--libraries)
 - [Papers & Research](#papers--research)
+- [Evals & Benchmarks](#evals--benchmarks)
 - [Articles & Talks](#articles--talks)
 
 ## Memory Frameworks & Libraries
@@ -30,9 +31,7 @@ Curated selection of papers on memory architectures for LLMs and agents.
 Dates are the first arXiv release (v1), ordered by release date, newest first.
 
 - `2026-05-19` — [Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory](https://arxiv.org/abs/2605.19952)
-- `2026-05-18` — [EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421)
 - `2026-05-13` — [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978)
-- `2026-05-12` — [LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues](https://arxiv.org/abs/2605.12493)
 - `2026-05-12` — [SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061)
 - `2026-05-07` — [From Storage to Experience: A Survey on the Evolution of LLM Agent Memory Mechanisms](https://arxiv.org/abs/2605.06716)
 - `2026-05-07` — [STALE: Can LLM Agents Know When Their Memories Are No Longer Valid?](https://arxiv.org/abs/2605.06527)
@@ -42,16 +41,11 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2026-04-02` — [Memory in the LLM Era: Modular Architectures and Strategies in a Unified Framework](https://arxiv.org/abs/2604.01707)
 - `2026-04-02` — [DeltaMem: Towards Agentic Memory Management via Reinforcement Learning](https://arxiv.org/abs/2604.01560)
 - `2026-03-31` — [MemFactory: Unified Inference & Training Framework for Agent Memory](https://arxiv.org/abs/2603.29493)
-- `2026-03-02` — [AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations](https://arxiv.org/abs/2603.01966)
-- `2026-02-22` — [Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320)
-- `2026-02-18` — [MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/abs/2602.16313)
 - `2026-02-14` — [Hippocampus: An Efficient and Scalable Memory Module for Agentic AI](https://arxiv.org/abs/2602.13594)
-- `2026-02-11` — [Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents](https://arxiv.org/abs/2602.10715)
 - `2026-02-08` — [Learning to Continually Learn via Meta-learning Agentic Memory Designs](https://arxiv.org/abs/2602.07755)
 - `2026-02-05` — [Graph-based Agent Memory: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2602.05665)
 - `2026-02-02` — [MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents](https://arxiv.org/abs/2602.02474)
 - `2026-02-02` — [Beyond RAG for Agent Memory: Retrieval by Decoupling and Aggregation](https://arxiv.org/abs/2602.02007)
-- `2026-01-17` — [MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models](https://arxiv.org/abs/2601.11969)
 - `2026-01-14` — [Rethinking Memory Mechanisms of Foundation Agents in the Second Half: A Survey](https://arxiv.org/abs/2602.06052)
 - `2026-01-13` — [AtomMem: Learnable Dynamic Agentic Memory with Atomic Memory Operation](https://arxiv.org/abs/2601.08323)
 - `2026-01-06` — [MAGMA: A Multi-Graph based Agentic Memory Architecture for AI Agents](https://arxiv.org/abs/2601.03236)
@@ -62,8 +56,6 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-12-15` — [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564)
 - `2025-12-14` — [Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects](https://arxiv.org/abs/2512.12818)
 - `2025-11-23` — [General Agentic Memory Via Deep Research](https://arxiv.org/abs/2511.18423)
-- `2025-10-27` — [Evaluating Long-Term Memory for Long-Context Question Answering](https://arxiv.org/abs/2510.23730)
-- `2025-10-20` — [MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281)
 - `2025-10-06` — [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618)
 - `2025-09-29` — [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](https://arxiv.org/abs/2510.02373)
 - `2025-09-29` — [MemGen: Weaving Generative Latent Memory for Self-Evolving Agents](https://arxiv.org/abs/2509.24704)
@@ -75,6 +67,21 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-02-17` — [A-MEM: Agentic Memory for LLM Agents](https://arxiv.org/abs/2502.12110)
 - `2025-02-17` — [Unveiling Privacy Risks in LLM Agent Memory](https://arxiv.org/abs/2502.13172)
 - `2025-01-20` — [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956)
+
+## Evals & Benchmarks
+
+Benchmarks and evaluation frameworks for agent memory.
+Dates are the first arXiv release (v1), ordered by release date, newest first.
+
+- `2026-05-18` — [EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](https://arxiv.org/abs/2605.18421)
+- `2026-05-12` — [LongMemEval-V2: Evaluating Long-Term Agent Memory Toward Experienced Colleagues](https://arxiv.org/abs/2605.12493)
+- `2026-03-02` — [AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations](https://arxiv.org/abs/2603.01966)
+- `2026-02-22` — [Anatomy of Agentic Memory: Taxonomy and Empirical Analysis of Evaluation and System Limitations](https://arxiv.org/abs/2602.19320)
+- `2026-02-18` — [MemoryArena: Benchmarking Agent Memory in Interdependent Multi-Session Agentic Tasks](https://arxiv.org/abs/2602.16313)
+- `2026-02-11` — [Locomo-Plus: Beyond-Factual Cognitive Memory Evaluation Framework for LLM Agents](https://arxiv.org/abs/2602.10715)
+- `2026-01-17` — [MemoryRewardBench: Benchmarking Reward Models for Long-Term Memory Management in Large Language Models](https://arxiv.org/abs/2601.11969)
+- `2025-10-27` — [Evaluating Long-Term Memory for Long-Context Question Answering](https://arxiv.org/abs/2510.23730)
+- `2025-10-20` — [MemoryBench: A Benchmark for Memory and Continual Learning in LLM Systems](https://arxiv.org/abs/2510.17281)
 
 ## Articles & Talks
 

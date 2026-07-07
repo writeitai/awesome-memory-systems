@@ -12,7 +12,6 @@ resources for giving AI systems short-term, long-term, and structured memory.
 - [Building Blocks](#building-blocks)
 - [Papers & Research](#papers--research)
 - [Evals & Benchmarks](#evals--benchmarks)
-- [Articles & Talks](#articles--talks)
 
 ## Memory Frameworks & Libraries
 
@@ -124,10 +123,6 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-02-18` — [REALTALK: A 21-Day Real-World Dataset for Long-Term Conversation](https://arxiv.org/abs/2502.13270) · [code](https://github.com/danny911kr/REALTALK)
 - `2024-10-14` — [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813) · [code](https://github.com/xiaowu0162/LongMemEval) · [dataset](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned)
 - `2024-02-27` — [Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)](https://arxiv.org/abs/2402.17753) · [code](https://github.com/snap-research/locomo)
-
-## Articles & Talks
-
-<!-- Blog posts, deep dives, and conference talks. -->
 
 ## Contributing
 

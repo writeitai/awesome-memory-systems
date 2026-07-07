@@ -12,19 +12,33 @@ resources for giving AI systems short-term, long-term, and structured memory.
 - [Building Blocks](#building-blocks)
 - [Papers & Research](#papers--research)
 - [Evals & Benchmarks](#evals--benchmarks)
+- [Related Lists](#related-lists)
 
 ## Memory Frameworks & Libraries
 
+- [Acontext](https://github.com/memodb-io/Acontext) — Agent skills as a memory layer; agents accumulate and reuse skills as persistent memory.
+- [agentmemory](https://github.com/rohitg00/agentmemory) — Persistent memory for AI coding agents (Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex CLI and other MCP clients).
 - [Cognee](https://github.com/topoteretes/cognee) — Open-source AI memory platform for agents; turns raw data into knowledge graphs combined with vector search through modular ECL (extract–cognify–load) pipelines.
+- [Engram](https://github.com/deepseek-ai/Engram) — DeepSeek's conditional memory via scalable lookup — a new axis of sparsity adding lookup-based memory inside LLMs (model-internal memory rather than an agent memory layer).
 - [Graphiti](https://github.com/getzep/graphiti) — Framework by Zep for building real-time, temporally-aware knowledge graphs as agent memory; tracks how facts change over time instead of only storing static snapshots.
 - [GraphRAG](https://github.com/microsoft/graphrag) — Microsoft's modular graph-based RAG system; extracts an entity knowledge graph from unstructured text and uses community summaries for reasoning over large private corpora.
 - [HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG) — Neurobiologically inspired long-term memory framework for LLMs modeled on hippocampal indexing theory; improves multi-hop retrieval (associativity) and sense-making over complex contexts.
 - [HiRAG](https://github.com/hhy-huang/HiRAG) — Hierarchical graph-based RAG (EMNLP 2025 Findings); builds multi-level knowledge graphs by recursively clustering entity embeddings (HiIndex) and retrieves across local, bridge, and global levels (HiRetrieval).
+- [Honcho](https://github.com/plastic-labs/honcho) — Memory library for building stateful agents, centered on modeling users and maintaining theory-of-mind style representations across sessions.
 - [Ladybug](https://github.com/LadybugDB/ladybug) — Embedded property graph database built for query speed and scalability; a storage substrate for graph-based memory rather than a memory framework itself.
 - [Letta](https://github.com/letta-ai/letta) — Framework (formerly MemGPT) for building stateful agents with advanced memory that can learn and self-improve over time; includes an API, CLI, and agent runtime.
+- [LightMem](https://github.com/zjunlp/LightMem) — Lightweight and efficient memory-augmented generation (ICLR 2026).
 - [LightRAG](https://github.com/HKUDS/LightRAG) — Simple and fast retrieval-augmented generation combining graph-based indexing with dual-level (local + global) retrieval.
 - [Mem0](https://github.com/mem0ai/mem0) — Universal memory layer for personalized AI; remembers user preferences and facts across sessions and adapts over time, with hosted and self-hosted options.
+- [Memobase](https://github.com/memodb-io/memobase) — User-profile-based long-term memory for AI chatbot applications.
+- [MemoryOS](https://github.com/BAI-LAB/MemoryOS) — Memory operating system for personalized AI agents, with OS-style hierarchical memory management (EMNLP 2025 Oral).
+- [Memvid](https://github.com/memvid/memvid) — Serverless, single-file memory layer for AI agents, positioned as a replacement for complex RAG pipelines.
+- [OpenMemory](https://github.com/CaviraOSS/OpenMemory) — Local persistent memory store for LLM applications, including Claude Desktop, GitHub Copilot, and Codex.
 - [PageIndex](https://github.com/VectifyAI/PageIndex) — Vectorless, reasoning-based RAG; builds a hierarchical table-of-contents-like tree index of documents that LLMs navigate by reasoning instead of vector similarity.
+- [ReMe](https://github.com/agentscope-ai/ReMe) — "Remember Me, Refine Me": memory management kit for agents from the AgentScope ecosystem.
+- [SimpleMem](https://github.com/aiming-lab/SimpleMem) — Efficient lifelong memory for LLM agents, covering both text and multimodal memories.
+- [Supermemory](https://github.com/supermemoryai/supermemory) — Fast, scalable memory and context engine with a Memory API and app; can run fully locally.
+- [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) — Fully local long-term memory for AI agents built on a 4-tier progressive pipeline.
 
 ## Building Blocks
 
@@ -87,7 +101,7 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-12-18` — [MemoryGraft: Persistent Compromise of LLM Agents via Poisoned Experience Retrieval](https://arxiv.org/abs/2512.16962)
 - `2025-12-15` — [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564)
 - `2025-12-14` — [Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects](https://arxiv.org/abs/2512.12818)
-- `2025-11-23` — [General Agentic Memory Via Deep Research](https://arxiv.org/abs/2511.18423)
+- `2025-11-23` — [General Agentic Memory Via Deep Research](https://arxiv.org/abs/2511.18423) · [code](https://github.com/VectorSpaceLab/general-agentic-memory)
 - `2025-10-06` — [Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](https://arxiv.org/abs/2510.04618)
 - `2025-09-29` — [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](https://arxiv.org/abs/2510.02373) · [code](https://github.com/TangciuYueng/AMemGuard)
 - `2025-09-29` — [MemGen: Weaving Generative Latent Memory for Self-Evolving Agents](https://arxiv.org/abs/2509.24704) · [code](https://github.com/bingreeky/MemGen)
@@ -123,6 +137,11 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-02-18` — [REALTALK: A 21-Day Real-World Dataset for Long-Term Conversation](https://arxiv.org/abs/2502.13270) · [code](https://github.com/danny911kr/REALTALK)
 - `2024-10-14` — [LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory](https://arxiv.org/abs/2410.10813) · [code](https://github.com/xiaowu0162/LongMemEval) · [dataset](https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned)
 - `2024-02-27` — [Evaluating Very Long-Term Conversational Memory of LLM Agents (LoCoMo)](https://arxiv.org/abs/2402.17753) · [code](https://github.com/snap-research/locomo)
+
+## Related Lists
+
+- [awesome-ai-memory](https://github.com/topoteretes/awesome-ai-memory) — A list of AI memory projects, maintained by the Cognee team.
+- [Agent-Memory-Paper-List](https://github.com/Shichun-Liu/Agent-Memory-Paper-List) — The paper list accompanying the survey "Memory in the Age of AI Agents".
 
 ## Contributing
 

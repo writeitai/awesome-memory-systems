@@ -17,33 +17,53 @@ resources for giving AI systems short-term, long-term, and structured memory.
 ## Memory Frameworks & Libraries
 
 - [Acontext](https://github.com/memodb-io/Acontext) — Agent skills as a memory layer; agents accumulate and reuse skills as persistent memory.
+- [AgentDB](https://github.com/ruvnet/agentdb) — Vector memory that gets smarter every time your agent uses it.
 - [Agentic Context Engine](https://github.com/kayba-ai/agentic-context-engine) — Agents that learn from experience via evolving playbooks; open-source implementation based on the ACE (Agentic Context Engineering) paper.
 - [agentmemory](https://github.com/rohitg00/agentmemory) — Persistent memory for AI coding agents (Claude Code, Copilot CLI, Cursor, Gemini CLI, Codex CLI and other MCP clients).
+- [Beads](https://github.com/gastownhall/beads) — A memory upgrade for your coding agent; graph-based issue tracking that doubles as durable agent memory.
+- [buildautomata_memory_mcp](https://github.com/brucepro/buildautomata_memory_mcp) — Memory MCP server and CLI.
+- [claude-mem](https://github.com/thedotmack/claude-mem) — Persistent context across sessions for every agent; captures everything your agent does.
+- [claude-supermemory](https://github.com/supermemoryai/claude-supermemory) — Lets Claude Code learn in real time, update its knowledge, and grow with you, backed by Supermemory.
 - [Cognee](https://github.com/topoteretes/cognee) — Open-source AI memory platform for agents; turns raw data into knowledge graphs combined with vector search through modular ECL (extract–cognify–load) pipelines.
+- [company-brain](https://github.com/caelstewart/company-brain) — "GitHub for knowledge work": an open-source temporal knowledge graph and organizational memory engine.
+- [ConDB](https://github.com/VectifyAI/ConDB) — The KV-cache-native context database, from the PageIndex team.
+- [cursor-memory-bank](https://github.com/vanzan01/cursor-memory-bank) — Modular, documentation-driven persistent memory framework built on Cursor custom modes.
+- [DeepRefine](https://github.com/HKUST-KnowComp/DeepRefine) — General LLM-based reasoning model for refining agent-compiled knowledge (HKUST KnowComp).
 - [Engram](https://github.com/deepseek-ai/Engram) — DeepSeek's conditional memory via scalable lookup — a new axis of sparsity adding lookup-based memory inside LLMs (model-internal memory rather than an agent memory layer).
 - [engram](https://github.com/Gentleman-Programming/engram) — Persistent memory system for AI coding agents; agent-agnostic Go binary with SQLite + FTS5 and an MCP server (unrelated to DeepSeek's Engram above).
+- [gbrain](https://github.com/garrytan/gbrain) — Garry Tan's opinionated OpenClaw/Hermes agent brain.
 - [Graphiti](https://github.com/getzep/graphiti) — Framework by Zep for building real-time, temporally-aware knowledge graphs as agent memory; tracks how facts change over time instead of only storing static snapshots.
 - [GraphRAG](https://github.com/microsoft/graphrag) — Microsoft's modular graph-based RAG system; extracts an entity knowledge graph from unstructured text and uses community summaries for reasoning over large private corpora.
 - [HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG) — Neurobiologically inspired long-term memory framework for LLMs modeled on hippocampal indexing theory; improves multi-hop retrieval (associativity) and sense-making over complex contexts.
 - [HiRAG](https://github.com/hhy-huang/HiRAG) — Hierarchical graph-based RAG (EMNLP 2025 Findings); builds multi-level knowledge graphs by recursively clustering entity embeddings (HiIndex) and retrieves across local, bridge, and global levels (HiRetrieval).
 - [Hivemind](https://github.com/activeloopai/hivemind) — Turns agent traces into reusable skills shared across agents (Activeloop).
+- [HMLR](https://github.com/Sean-V-Dev/HMLR-Agentic-AI-Memory-System) — Living memory for AI.
 - [Honcho](https://github.com/plastic-labs/honcho) — Memory library for building stateful agents, centered on modeling users and maintaining theory-of-mind style representations across sessions.
+- [khive](https://github.com/ohdearquant/khive) — A knowledge graph your AI agents build, query, and grow; for agents that need structure beyond vectors.
 - [Ladybug](https://github.com/LadybugDB/ladybug) — Embedded property graph database built for query speed and scalability; a storage substrate for graph-based memory rather than a memory framework itself.
 - [Letta](https://github.com/letta-ai/letta) — Framework (formerly MemGPT) for building stateful agents with advanced memory that can learn and self-improve over time; includes an API, CLI, and agent runtime.
 - [LightMem](https://github.com/zjunlp/LightMem) — Lightweight and efficient memory-augmented generation (ICLR 2026).
 - [LightRAG](https://github.com/HKUDS/LightRAG) — Simple and fast retrieval-augmented generation combining graph-based indexing with dual-level (local + global) retrieval.
 - [Mem0](https://github.com/mem0ai/mem0) — Universal memory layer for personalized AI; remembers user preferences and facts across sessions and adapts over time, with hosted and self-hosted options.
 - [Memobase](https://github.com/memodb-io/memobase) — User-profile-based long-term memory for AI chatbot applications.
+- [MemoBrain](https://github.com/qhjqhj00/MemoBrain) — Executive memory for coherent long-horizon reasoning.
+- [memory-lancedb-pro](https://github.com/CortexReach/memory-lancedb-pro) — Enhanced LanceDB memory plugin for OpenClaw with hybrid retrieval (vector + BM25) and cross-encoder reranking.
 - [MemoryOS](https://github.com/BAI-LAB/MemoryOS) — Memory operating system for personalized AI agents, with OS-style hierarchical memory management (EMNLP 2025 Oral).
+- [MemPalace](https://github.com/MemPalace/mempalace) — Self-described "best-benchmarked open-source AI memory system"; free and open source.
 - [Memvid](https://github.com/memvid/memvid) — Serverless, single-file memory layer for AI agents, positioned as a replacement for complex RAG pipelines.
+- [Momo](https://github.com/momomemory/momo) — Self-hostable AI memory system written in Rust, inspired by Supermemory.
 - [OpenHuman](https://github.com/tinyhumansai/openhuman) — Personal AI that builds a local-first memory of your life.
 - [OpenKB](https://github.com/VectifyAI/OpenKB) — Open LLM knowledge base, from the PageIndex team.
 - [OpenMemory](https://github.com/CaviraOSS/OpenMemory) — Local persistent memory store for LLM applications, including Claude Desktop, GitHub Copilot, and Codex.
+- [OpenViking](https://github.com/volcengine/OpenViking) — The context database for AI agents (Volcengine/ByteDance).
 - [PageIndex](https://github.com/VectifyAI/PageIndex) — Vectorless, reasoning-based RAG; builds a hierarchical table-of-contents-like tree index of documents that LLMs navigate by reasoning instead of vector similarity.
 - [Recall](https://github.com/raiyanyahya/recall) — Durable project memory for Claude Code sessions, so you stop re-explaining your project every session.
 - [ReMe](https://github.com/agentscope-ai/ReMe) — "Remember Me, Refine Me": memory management kit for agents from the AgentScope ecosystem.
+- [Scout](https://github.com/agno-agi/scout) — Open-source company brain (Agno).
+- [Semantica](https://github.com/Hawksight-AI/semantica) — Accountability and context layer for AI: context graphs, decision intelligence, and full provenance.
 - [SimpleMem](https://github.com/aiming-lab/SimpleMem) — Efficient lifelong memory for LLM agents, covering both text and multimodal memories.
 - [Supermemory](https://github.com/supermemoryai/supermemory) — Fast, scalable memory and context engine with a Memory API and app; can run fully locally.
+- [Sylph](https://github.com/getnao/sylph) — Open-source company brain: run your company with AI agents, skills, and a self-improving context layer.
 - [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) — Fully local long-term memory for AI agents built on a 4-tier progressive pipeline.
 
 ## Building Blocks
@@ -72,6 +92,11 @@ them.
 - [GLiNER](https://github.com/urchade/GLiNER) — Generalist and lightweight model for zero-shot named entity recognition.
 - [GLiREL](https://github.com/jackboyla/GLiREL) — Generalist and lightweight model for zero-shot relation extraction; companion to GLiNER.
 
+### Knowledge Graph Construction
+
+- [DataFlow-KG](https://github.com/OpenDCAI/DataFlow-KG) — Knowledge graph data preparation with DataFlow-style operators and pipelines.
+- [Understand Anything](https://github.com/Lum1104/Understand-Anything) — Turns any codebase, knowledge base, or docs into an interactive knowledge graph you can explore, search, and query.
+
 ### Coreference Resolution
 
 - [fastcoref](https://github.com/shon-otmazgin/fastcoref) — Fast, accurate, and easy-to-use coreference resolution (F-COREF).
@@ -89,6 +114,7 @@ Curated selection of papers on memory architectures for LLMs and agents.
 Dates are the first arXiv release (v1), ordered by release date, newest first.
 
 - `2026-05-19` — [Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory](https://arxiv.org/abs/2605.19952) · [code](https://github.com/tmlr-group/TriMem)
+- `2026-05-15` — [DimMem: Dimensional Structuring for Efficient Long-Term Agent Memory](https://arxiv.org/abs/2605.15759) · [code](https://github.com/ChowRunFa/DimMem)
 - `2026-05-13` — [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978)
 - `2026-05-13` — [Cognifold: Always-On Proactive Memory via Cognitive Folding](https://arxiv.org/abs/2605.13438) · [code](https://github.com/OpenNorve/CogniFold)
 - `2026-05-12` — [SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory](https://arxiv.org/abs/2605.12061)
@@ -119,6 +145,7 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-09-29` — [A-MemGuard: A Proactive Defense Framework for LLM-Based Agent Memory](https://arxiv.org/abs/2510.02373) · [code](https://github.com/TangciuYueng/AMemGuard)
 - `2025-09-29` — [MemGen: Weaving Generative Latent Memory for Self-Evolving Agents](https://arxiv.org/abs/2509.24704) · [code](https://github.com/bingreeky/MemGen)
 - `2025-09-29` — [ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](https://arxiv.org/abs/2509.25140) · [code](https://github.com/google-research/reasoning-bank)
+- `2025-09-12` — [HetaRAG: Hybrid Deep Retrieval-Augmented Generation across Heterogeneous Data Stores](https://arxiv.org/abs/2509.21336) · [code](https://github.com/KnowledgeXLab/HetaRAG)
 - `2025-08-13` — [Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory (M3-Agent)](https://arxiv.org/abs/2508.09736) · [code](https://github.com/ByteDance-Seed/m3-agent)
 - `2025-07-30` — [Git Context Controller: Manage the Context of LLM-based Agents like Git](https://arxiv.org/abs/2508.00031)
 - `2025-07-10` — [MIRIX: Multi-Agent Memory System for LLM-Based Agents](https://arxiv.org/abs/2507.07957) · [code](https://github.com/Mirix-AI/MIRIX)
@@ -130,6 +157,7 @@ Dates are the first arXiv release (v1), ordered by release date, newest first.
 - `2025-02-17` — [Unveiling Privacy Risks in LLM Agent Memory](https://arxiv.org/abs/2502.13172)
 - `2025-02-15` — [Towards Effective Extraction and Evaluation of Factual Claims (Claimify)](https://arxiv.org/abs/2502.10855)
 - `2025-01-20` — [Zep: A Temporal Knowledge Graph Architecture for Agent Memory](https://arxiv.org/abs/2501.13956) · [code](https://github.com/getzep/graphiti)
+- `2024-12-12` — [Memory Layers at Scale](https://arxiv.org/abs/2412.09764) · [code](https://github.com/facebookresearch/memory)
 - `2024-09-11` — [Agent Workflow Memory (AWM)](https://arxiv.org/abs/2409.07429) · [code](https://github.com/zorazrw/agent-workflow-memory)
 
 ## Evals & Benchmarks

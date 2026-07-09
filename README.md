@@ -6,6 +6,10 @@ Memory is what turns a stateless model into an agent that learns, remembers,
 and improves over time. This list collects libraries, frameworks, papers, and
 resources for giving AI systems short-term, long-term, and structured memory.
 
+> **Origin:** this list grew out of [Ultimate Memory](https://github.com/writeitai/ultimate-memory),
+> writeit.ai's memory system for AI — most of the frameworks, papers, and
+> benchmarks below served as research and inspiration for its design.
+
 ## Contents
 
 - [Memory Frameworks & Libraries](#memory-frameworks--libraries)

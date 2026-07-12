@@ -66,7 +66,7 @@ resources for giving AI systems short-term, long-term, and structured memory.
 - [Scout](https://github.com/agno-agi/scout) — Open-source company brain (Agno).
 - [Semantica](https://github.com/Hawksight-AI/semantica) — Accountability and context layer for AI: context graphs, decision intelligence, and full provenance.
 - [SimpleMem](https://github.com/aiming-lab/SimpleMem) — Efficient lifelong memory for LLM agents, covering both text and multimodal memories.
-- [Supermemory](https://github.com/supermemoryai/supermemory) — Fast, scalable memory and context engine with a Memory API and app; can run fully locally.
+- [Supermemory](https://github.com/supermemoryai/supermemory) — Memory and context engine behind a hosted API; the MIT-licensed repo contains the ecosystem around it — web app, browser/Raycast extensions, MCP server, and SDKs — while the engine itself is closed-source (Docker self-hosting offered separately).
 - [Sylph](https://github.com/getnao/sylph) — Open-source company brain: run your company with AI agents, skills, and a self-improving context layer.
 - [TencentDB Agent Memory](https://github.com/TencentCloud/TencentDB-Agent-Memory) — Fully local long-term memory for AI agents built on a 4-tier progressive pipeline.
 

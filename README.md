@@ -43,6 +43,7 @@ resources for giving AI systems short-term, long-term, and structured memory.
 - [Hivemind](https://github.com/activeloopai/hivemind) — Turns agent traces into reusable skills shared across agents (Activeloop).
 - [HMLR](https://github.com/Sean-V-Dev/HMLR-Agentic-AI-Memory-System) — Living memory for AI.
 - [Honcho](https://github.com/plastic-labs/honcho) — Memory library for building stateful agents, centered on modeling users and maintaining theory-of-mind style representations across sessions.
+- [Hyperconsciousness](https://github.com/louis030195/hyperconsciousness) — Developer-alpha Rust store for encrypted, append-only knowledge with CLI/MCP access through scoped, expiring grants; MIT licensed, built from source.
 - [khive](https://github.com/ohdearquant/khive) — A knowledge graph your AI agents build, query, and grow; for agents that need structure beyond vectors.
 - [Ladybug](https://github.com/LadybugDB/ladybug) — Embedded property graph database built for query speed and scalability; a storage substrate for graph-based memory rather than a memory framework itself.
 - [Letta](https://github.com/letta-ai/letta) — Framework (formerly MemGPT) for building stateful agents with advanced memory that can learn and self-improve over time; includes an API, CLI, and agent runtime.

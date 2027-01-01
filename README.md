@@ -117,6 +117,7 @@ them.
 Curated selection of papers on memory architectures for LLMs and agents.
 Dates are the first arXiv release (v1), ordered by release date, newest first.
 
+- `2026-11-07` — [Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/abs/2611.10439)
 - `2026-05-19` — [Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory](https://arxiv.org/abs/2605.19952) · [code](https://github.com/tmlr-group/TriMem)
 - `2026-05-15` — [DimMem: Dimensional Structuring for Efficient Long-Term Agent Memory](https://arxiv.org/abs/2605.15759) · [code](https://github.com/ChowRunFa/DimMem)
 - `2026-05-13` — [Useful Memories Become Faulty When Continuously Updated by LLMs](https://arxiv.org/abs/2605.12978)
